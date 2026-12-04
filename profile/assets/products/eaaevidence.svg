@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="EAA Evidence">
+  <defs>
+    <linearGradient id="prod-eaaevidence" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <!-- The evidence pack: two stacked documents -->
+  <path d="M14 8 L30 8 L38 16 L38 40 L14 40 Z"
+        fill="none" stroke="url(#prod-eaaevidence)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M30 8 L30 16 L38 16" fill="none" stroke="url(#prod-eaaevidence)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M10 14 L10 44 L32 44" fill="none" stroke="url(#prod-eaaevidence)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <!-- The conformance tick -->
+  <path d="M19 28 L24 33 L33 22" fill="none" stroke="url(#prod-eaaevidence)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
