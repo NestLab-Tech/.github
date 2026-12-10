@@ -64,9 +64,9 @@ The studio's published repositories live under the founder's account, AleksNeStu
 
 | Repository | What it is | Stars | Live |
 |---|---|---|---|
-| [**ai-real-estate-assistant**](https://github.com/AleksNeStu/ai-real-estate-assistant) | Open-source AI real estate assistant: RAG + vector search over your own listings, 17 LLM providers, FastAPI + Next.js. Run it on your own server with Docker, or try the live demo. | 330 | [open](https://realty.kittray.com) |
+| [**ai-real-estate-assistant**](https://github.com/AleksNeStu/ai-real-estate-assistant) | Open-source AI real estate assistant: RAG + vector search over your own listings, 17 LLM providers, FastAPI + Next.js. Run it on your own server with Docker, or try the live demo. | 332 | [open](https://realty.kittray.com) |
 
-**AleksNeStu/ai-real-estate-assistant** - 330 stars, 117 forks, MIT.
+**AleksNeStu/ai-real-estate-assistant** - 332 stars, 118 forks, MIT.
 
 Retrieval over 17 LLM providers behind one interface, in 9 languages.
 
