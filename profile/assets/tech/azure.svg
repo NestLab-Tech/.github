@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="26" viewBox="0 0 77 26" role="img" aria-label="Azure">
+  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#A78BFA"/>
+  </linearGradient></defs>
+  <rect width="77" height="26" rx="6" fill="#0E1119"/>
+  <circle cx="16" cy="13" r="5" fill="url(#g)"/>
+  <text x="30" y="17.5" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" textLength="35" lengthAdjust="spacingAndGlyphs">Azure</text>
+</svg>
