@@ -2,5 +2,5 @@
   <rect width="88" height="28" rx="6" fill="#0E1119"/>
   <rect x="4" y="4" width="20" height="20" rx="4" fill="#FFFFFF"/>
   <svg x="7" y="7" width="14" height="14" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet"><path fill="#8E75B2" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg>
-  <text x="32" y="18.5" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" textLength="42" lengthAdjust="spacingAndGlyphs">Gemini</text>
+  <text x="32" y="18.2" font-family="Verdana, 'DejaVu Sans', Geneva, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Gemini</text>
 </svg>
