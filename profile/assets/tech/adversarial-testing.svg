@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="179" height="28" viewBox="0 0 179 28" role="img" aria-label="Adversarial testing">
+  <rect width="179" height="28" rx="6" fill="#0E1119"/>
+  <rect x="4" y="4" width="20" height="20" rx="4" fill="#FFFFFF"/>
+  <svg x="7" y="7" width="14" height="14" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet"><path fill="none" stroke="#4F46E5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6L12 3Zm-3 9 2.2 2.2L15.5 10"/></svg>
+  <text x="32" y="18.5" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" textLength="133" lengthAdjust="spacingAndGlyphs">Adversarial testing</text>
+</svg>
