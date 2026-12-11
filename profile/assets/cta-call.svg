@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="223" height="28" viewBox="0 0 223 28" role="img" aria-label="Book a free 30-minute call">
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="36" viewBox="0 0 210 36" role="img" aria-label="Book a free call">
   <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
     <stop offset="0%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#A78BFA"/>
   </linearGradient></defs>
-  <rect x="0.5" y="0.5" width="222" height="27" rx="6" fill="#0E1119" stroke="#334155"/>
-  <text x="111" y="19" text-anchor="middle" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#E2E8F0" textLength="187" lengthAdjust="spacingAndGlyphs">Book a free 30-minute call</text>
+  <rect x="0.75" y="0.75" width="208.5" height="34.5" rx="8" fill="#0E1119" stroke="#475569" stroke-width="1.5"/>
+  <text x="105" y="22.7" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', Geneva, sans-serif" font-size="13" font-weight="700" fill="#E2E8F0">Book a free call</text>
 </svg>
