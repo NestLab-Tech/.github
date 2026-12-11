@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="109" height="28" viewBox="0 0 109 28" role="img" aria-label="Tailscale">
-  <rect width="109" height="28" rx="6" fill="#0E1119"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="28" viewBox="0 0 99 28" role="img" aria-label="Tailscale">
+  <rect width="99" height="28" rx="6" fill="#0E1119"/>
   <rect x="4" y="4" width="20" height="20" rx="4" fill="#FFFFFF"/>
   <svg x="7" y="7" width="14" height="14" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet"><path fill="#242424" d="M24 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm-9 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm0-9a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm6-6a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0-.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM3 24a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0-.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm18 .5a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0-.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM6 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm9-9a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm-3 2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM6 3a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM3 5.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>
-  <text x="32" y="18.5" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" textLength="63" lengthAdjust="spacingAndGlyphs">Tailscale</text>
+  <text x="32" y="18.2" font-family="Verdana, 'DejaVu Sans', Geneva, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Tailscale</text>
 </svg>
