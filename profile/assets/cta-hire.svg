@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="194" height="28" viewBox="0 0 194 28" role="img" aria-label="Hire me - B2B contract">
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="36" viewBox="0 0 210 36" role="img" aria-label="Hire me - B2B contract">
   <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
     <stop offset="0%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#A78BFA"/>
   </linearGradient></defs>
-  <rect width="194" height="28" rx="6" fill="#60A5FA"/>
-  <text x="97" y="19" text-anchor="middle" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#05070C" textLength="158" lengthAdjust="spacingAndGlyphs">Hire me - B2B contract</text>
+  <rect width="210" height="36" rx="8" fill="#60A5FA"/>
+  <text x="105" y="22.7" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', Geneva, sans-serif" font-size="13" font-weight="700" fill="#05070C">Hire me - B2B contract</text>
 </svg>
