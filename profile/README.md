@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="NestLab Tech - a founder-led AI studio in the EU">
+<img src="assets/banner.png?v=1e1a3328" alt="NestLab Tech - a founder-led AI studio in the EU">
 
 # NestLab Tech
 
@@ -36,14 +36,14 @@ Detail on [nestlab.tech/services](https://nestlab.tech/services?utm_source=githu
 Five products under our own brand, plus the open-source project they are built on.
 Dated case studies on [nestlab.tech/work](https://nestlab.tech/work?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme).
 
-| | Product | What it does | Status | Site |
-|---|---|---|---|---|
-| <img src="assets/products/euaigap.svg" width="30" alt=""> | [**EU AI Act Scanner**](https://nestlab.tech/products/euaigap?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | Automated EU AI Act (Regulation 2024/1689) compliance assessment: 5-tier risk classification, 8-area scoring, 4 generated compliance documents. | Live | [euaigap.com](https://euaigap.com) |
-| <img src="assets/products/eaaevidence.svg" width="30" alt=""> | [**EAA Evidence**](https://nestlab.tech/products/eaaevidence?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | Accessibility evidence packs for EU web agencies: an EAA accessibility statement, a WCAG 2.2 AA conformance report and a dated scan history per client site. | Live | [eaaevidence.com](https://eaaevidence.com) |
-| <img src="assets/products/propvectorai.svg" width="30" alt=""> | [**PropVector AI**](https://nestlab.tech/products/propvectorai?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | Commercial AI real-estate SaaS. ChromaDB vector search, MLS integration, 9 languages, ROI / CMA valuation, multi-year price forecast. In development. | Waitlist | [live demo](https://realty.kittray.com/) |
-| <img src="assets/products/checkcv.svg" width="30" alt=""> | [**CheckCV**](https://nestlab.tech/products/checkcv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | CV analysis for recruiting teams. Multi-format parsing, AI scoring, weighted rubric, candidate pipeline, white-label branding. In development, waitlist open. | Waitlist | waitlist |
-| <img src="assets/products/tunecv.svg" width="30" alt=""> | [**TuneCV**](https://nestlab.tech/products/tunecv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | See your resume the way an ATS reads it: score a CV against a job post, fix what is missing, tailor and track. In development, waitlist open. | Waitlist | waitlist |
-| <img src="assets/products/openstore.svg" width="30" alt=""> | [**AI Real Estate Assistant**](https://nestlab.tech/products/openstore?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | Open-source AI real-estate search, MIT licensed. RAG with ChromaDB, 17 LLM providers, 9 languages. The open-source sibling of PropVector AI. | MIT | [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) |
+| Product | What it does | Status | Site |
+|---|---|---|---|
+| <img src="assets/products/euaigap-tile.svg?v=b51d5314" alt="" width="32" height="32"> [**EU AI Act Scanner**](https://nestlab.tech/products/euaigap?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | Automated EU AI Act (Regulation 2024/1689) compliance assessment: 5-tier risk classification, 8-area scoring, 4 generated compliance documents. | Live | [euaigap.com](https://euaigap.com) |
+| <img src="assets/products/eaaevidence-tile.svg?v=95060438" alt="" width="32" height="32"> [**EAA Evidence**](https://nestlab.tech/products/eaaevidence?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | Accessibility evidence packs for EU web agencies: an EAA accessibility statement, a WCAG 2.2 AA conformance report and a dated scan history per client site. | Live | [eaaevidence.com](https://eaaevidence.com) |
+| <img src="assets/products/propvectorai-tile.svg?v=967d8537" alt="" width="32" height="32"> [**PropVector AI**](https://nestlab.tech/products/propvectorai?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | Commercial AI real-estate SaaS. ChromaDB vector search, MLS integration, 9 languages, ROI / CMA valuation, multi-year price forecast. In development. | Waitlist | [live demo](https://realty.kittray.com/) |
+| <img src="assets/products/checkcv-tile.svg?v=2d341bca" alt="" width="32" height="32"> [**CheckCV**](https://nestlab.tech/products/checkcv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | CV analysis for recruiting teams. Multi-format parsing, AI scoring, weighted rubric, candidate pipeline, white-label branding. In development, waitlist open. | Waitlist | waitlist |
+| <img src="assets/products/tunecv-tile.svg?v=60ca7a0d" alt="" width="32" height="32"> [**TuneCV**](https://nestlab.tech/products/tunecv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | See your resume the way an ATS reads it: score a CV against a job post, fix what is missing, tailor and track. In development, waitlist open. | Waitlist | waitlist |
+| <img src="assets/products/openstore-tile.svg?v=f70c37a7" alt="" width="32" height="32"> [**AI Real Estate Assistant**](https://nestlab.tech/products/openstore?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | Open-source AI real-estate search, MIT licensed. RAG with ChromaDB, 17 LLM providers, 9 languages. The open-source sibling of PropVector AI. | MIT | [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) |
 
 ---
 
