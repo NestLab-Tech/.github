@@ -38,12 +38,12 @@ Dated case studies on [nestlab.tech/work](https://nestlab.tech/work?utm_source=g
 
 | Product | What it does | Status | Site |
 |---|---|---|---|
-| <img src="assets/products/euaigap-tile.svg?v=b51d5314" alt="" width="32" height="32"> [**EU AI Act Scanner**](https://nestlab.tech/products/euaigap?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | Automated EU AI Act (Regulation 2024/1689) compliance assessment: 5-tier risk classification, 8-area scoring, 4 generated compliance documents. | Live | [euaigap.com](https://euaigap.com) |
-| <img src="assets/products/eaaevidence-tile.svg?v=95060438" alt="" width="32" height="32"> [**EAA Evidence**](https://nestlab.tech/products/eaaevidence?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | Accessibility evidence packs for EU web agencies: an EAA accessibility statement, a WCAG 2.2 AA conformance report and a dated scan history per client site. | Live | [eaaevidence.com](https://eaaevidence.com) |
-| <img src="assets/products/propvectorai-tile.svg?v=967d8537" alt="" width="32" height="32"> [**PropVector AI**](https://nestlab.tech/products/propvectorai?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | Commercial AI real-estate SaaS. ChromaDB vector search, MLS integration, 9 languages, ROI / CMA valuation, multi-year price forecast. In development. | Waitlist | [live demo](https://realty.kittray.com/) |
-| <img src="assets/products/checkcv-tile.svg?v=2d341bca" alt="" width="32" height="32"> [**CheckCV**](https://nestlab.tech/products/checkcv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | CV analysis for recruiting teams. Multi-format parsing, AI scoring, weighted rubric, candidate pipeline, white-label branding. In development, waitlist open. | Waitlist | waitlist |
-| <img src="assets/products/tunecv-tile.svg?v=60ca7a0d" alt="" width="32" height="32"> [**TuneCV**](https://nestlab.tech/products/tunecv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | See your resume the way an ATS reads it: score a CV against a job post, fix what is missing, tailor and track. In development, waitlist open. | Waitlist | waitlist |
-| <img src="assets/products/openstore-tile.svg?v=f70c37a7" alt="" width="32" height="32"> [**AI Real Estate Assistant**](https://nestlab.tech/products/openstore?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) | Open-source AI real-estate search, MIT licensed. RAG with ChromaDB, 17 LLM providers, 9 languages. The open-source sibling of PropVector AI. | MIT | [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) |
+| <img src="assets/products/euaigap-tile.svg?v=b51d5314" alt="" width="32" height="32"><br>[**EU AI Act Scanner**](https://nestlab.tech/products/euaigap?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/euaigap.webp?v=3fd21f22" alt="EU AI Act Scanner - screenshot" width="220"> | Automated EU AI Act (Regulation 2024/1689) compliance assessment: 5-tier risk classification, 8-area scoring, 4 generated compliance documents. | Live | [euaigap.com](https://euaigap.com) |
+| <img src="assets/products/eaaevidence-tile.svg?v=95060438" alt="" width="32" height="32"><br>[**EAA Evidence**](https://nestlab.tech/products/eaaevidence?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/eaaevidence.webp?v=431238ab" alt="EAA Evidence - screenshot" width="220"> | Accessibility evidence packs for EU web agencies: an EAA accessibility statement, a WCAG 2.2 AA conformance report and a dated scan history per client site. | Live | [eaaevidence.com](https://eaaevidence.com) |
+| <img src="assets/products/propvectorai-tile.svg?v=967d8537" alt="" width="32" height="32"><br>[**PropVector AI**](https://nestlab.tech/products/propvectorai?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/propvectorai.webp?v=7e8b2bee" alt="PropVector AI - screenshot" width="220"> | Commercial AI real-estate SaaS. ChromaDB vector search, MLS integration, 9 languages, ROI / CMA valuation, multi-year price forecast. In development. | Waitlist | [propvectorai.com](https://propvectorai.com)<br>[live demo](https://realty.kittray.com/) |
+| <img src="assets/products/checkcv-tile.svg?v=2d341bca" alt="" width="32" height="32"><br>[**CheckCV**](https://nestlab.tech/products/checkcv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/checkcv.webp?v=d7bac67d" alt="CheckCV - screenshot" width="220"> | CV analysis for recruiting teams. Multi-format parsing, AI scoring, weighted rubric, candidate pipeline, white-label branding. In development, waitlist open. | Waitlist | [checkcv.co](https://checkcv.co) |
+| <img src="assets/products/tunecv-tile.svg?v=60ca7a0d" alt="" width="32" height="32"><br>[**TuneCV**](https://nestlab.tech/products/tunecv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/tunecv.webp?v=70c892ae" alt="TuneCV - screenshot" width="220"> | See your resume the way an ATS reads it: score a CV against a job post, fix what is missing, tailor and track. In development, waitlist open. | Waitlist | [tunecv.co](https://tunecv.co) |
+| <img src="assets/products/openstore-tile.svg?v=f70c37a7" alt="" width="32" height="32"><br>[**AI Real Estate Assistant**](https://nestlab.tech/products/openstore?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/openstore.webp?v=7e8b2bee" alt="AI Real Estate Assistant - screenshot" width="220"> | Open-source AI real-estate search, MIT licensed. RAG with ChromaDB, 17 LLM providers, 9 languages. The open-source sibling of PropVector AI. | MIT | [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant)<br>[live demo](https://realty.kittray.com/) |
 
 ---
 
@@ -68,7 +68,29 @@ The studio's published repositories live under the founder's account, AleksNeStu
 
 **AleksNeStu/ai-real-estate-assistant** - 332 stars, 119 forks, MIT.
 
-Retrieval over 17 LLM providers behind one interface, in 9 languages.
+| Measured on the repository | |
+|---|---|
+| **17** | LLM providers behind one interface, local Ollama included |
+| **9** | interface languages on one index |
+| **32** | tagged releases, latest v5.10.0 |
+| **1,945** | commits on the default branch |
+| **197** | merged pull requests |
+| **7** | contributors |
+
+Counted from the GitHub API on 2026-12-11.
+
+### Run it yourself: what you get and what it costs
+
+| You get | You take on |
+|---|---|
+| Your listings and your buyers' questions stay on your own server - only the model provider you choose sees a query, and none does with a local model | You run it: updates, backups and uptime are yours |
+| Any of 17 LLM providers, or a local model through Ollama: no per-query API bill and it works offline | You bring the model keys and pay the provider, or the hardware for a local model |
+| MIT licence: change it, white-label it, ship it inside your own product | No managed MLS or portal integrations - those are the hosted PropVector AI tier |
+| Copy one compose file and run docker compose up -d; Kubernetes manifests and a self-host deploy workflow are in the repository | No SLA or support contract unless you engage the studio |
+| Every line is inspectable - the same code that runs the live demo |  |
+
+Prefer it managed, with integrations? That is [PropVector AI](https://nestlab.tech/products/propvectorai?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme), the hosted tier - waitlist open.
+
 
 [Live demo](https://realty.kittray.com)
 
