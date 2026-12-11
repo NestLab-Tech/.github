@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="116" height="28" viewBox="0 0 116 28" role="img" aria-label="Serverless">
-  <rect width="116" height="28" rx="6" fill="#0E1119"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="111" height="28" viewBox="0 0 111 28" role="img" aria-label="Serverless">
+  <rect width="111" height="28" rx="6" fill="#0E1119"/>
   <rect x="4" y="4" width="20" height="20" rx="4" fill="#FFFFFF"/>
   <svg x="7" y="7" width="14" height="14" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet"><path fill="#FD5750" d="M0 17.57h4.248l-1.316 3.974H0zm0-7.557h6.75l-1.316 3.974H0zm0-7.557h9.252L7.936 6.431H0zm13.44 0H24v3.975H12.123zM9.62 13.987l1.317-3.974H24v3.974zM8.436 17.57H24v3.975H7.119Z"/></svg>
-  <text x="32" y="18.5" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" textLength="70" lengthAdjust="spacingAndGlyphs">Serverless</text>
+  <text x="32" y="18.2" font-family="Verdana, 'DejaVu Sans', Geneva, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Serverless</text>
 </svg>
