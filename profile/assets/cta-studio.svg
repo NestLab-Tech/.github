@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="28" viewBox="0 0 166 28" role="img" aria-label="Visit NestLab Tech">
+  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#A78BFA"/>
+  </linearGradient></defs>
+  <rect width="166" height="28" rx="6" fill="url(#g)"/>
+  <text x="83" y="19" text-anchor="middle" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#05070C" textLength="130" lengthAdjust="spacingAndGlyphs">Visit NestLab Tech</text>
+</svg>
