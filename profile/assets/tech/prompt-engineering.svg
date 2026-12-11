@@ -2,5 +2,5 @@
   <rect width="172" height="28" rx="6" fill="#0E1119"/>
   <rect x="4" y="4" width="20" height="20" rx="4" fill="#FFFFFF"/>
   <svg x="7" y="7" width="14" height="14" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet"><path fill="none" stroke="#4F46E5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v5M12 16v5M3 12h5M16 12h5M5.6 5.6l3.2 3.2M15.2 15.2l3.2 3.2M5.6 18.4l3.2-3.2M15.2 8.8l3.2-3.2"/></svg>
-  <text x="32" y="18.5" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" textLength="126" lengthAdjust="spacingAndGlyphs">Prompt engineering</text>
+  <text x="32" y="18.2" font-family="Verdana, 'DejaVu Sans', Geneva, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">Prompt engineering</text>
 </svg>
