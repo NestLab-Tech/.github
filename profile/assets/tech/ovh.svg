@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="67" height="28" viewBox="0 0 67 28" role="img" aria-label="OVH">
-  <rect width="67" height="28" rx="6" fill="#0E1119"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="71" height="28" viewBox="0 0 71 28" role="img" aria-label="OVH">
+  <rect width="71" height="28" rx="6" fill="#0E1119"/>
   <rect x="4" y="4" width="20" height="20" rx="4" fill="#FFFFFF"/>
   <svg x="7" y="7" width="14" height="14" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet"><path fill="#123F6D" d="M19.881 10.095l2.563-4.45C23.434 7.389 24 9.404 24 11.555c0 2.88-1.017 5.523-2.71 7.594h-6.62l2.04-3.541h-2.696l3.176-5.513h2.691zm-2.32-5.243L9.333 19.14l.003.009H2.709C1.014 17.077 0 14.435 0 11.555c0-2.152.57-4.17 1.561-5.918L5.855 13.1 10.6 4.852h6.961z"/></svg>
-  <text x="32" y="18.5" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" textLength="21" lengthAdjust="spacingAndGlyphs">OVH</text>
+  <text x="32" y="18.2" font-family="Verdana, 'DejaVu Sans', Geneva, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">OVH</text>
 </svg>
