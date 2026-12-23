@@ -72,12 +72,12 @@ The studio's published repositories live under the founder's account, AleksNeStu
 |---|---|
 | **19** | LLM providers behind one interface, local Ollama included |
 | **9** | interface languages on one index |
-| **33** | tagged releases, latest v5.13.0 |
-| **2,093** | commits on the default branch |
+| **34** | tagged releases, latest v5.16.0 |
+| **2,116** | commits on the default branch |
 | **210** | merged pull requests |
 | **7** | contributors |
 
-Counted from the GitHub API on 2026-12-22.
+Counted from the GitHub API on 2026-12-23.
 
 ### Run it yourself: what you get and what it costs
 
