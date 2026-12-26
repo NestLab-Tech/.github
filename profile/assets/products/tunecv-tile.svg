@@ -2,7 +2,7 @@
   <rect width="32" height="32" rx="8" fill="#0E1119"/>
   <svg x="5" y="5" width="22" height="22" viewBox="0 0 48 48" preserveAspectRatio="xMidYMid meet">
   <defs>
-    <linearGradient id="prod-tunecv" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="prod-tunecv" gradientUnits="userSpaceOnUse" x1="4" y1="4" x2="44" y2="44">
       <stop offset="0%" stop-color="#60A5FA"/>
       <stop offset="100%" stop-color="#A78BFA"/>
     </linearGradient>
