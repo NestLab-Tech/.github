@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png?v=1e1a3328" alt="NestLab Tech - a founder-led AI studio in the EU">
+<img src="assets/banner.png?v=dab432d0" alt="NestLab Tech - Less manual work. More leads.">
 
 # NestLab Tech
 
@@ -80,7 +80,7 @@ The studio's published repositories live under the founder's account, AleksNeStu
 | **210** | merged pull requests |
 | **7** | contributors |
 
-Counted from the GitHub API on 2026-12-26.
+Counted from the GitHub API on 2026-12-27.
 
 ### Run it yourself: what you get and what it costs
 
