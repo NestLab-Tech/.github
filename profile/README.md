@@ -11,7 +11,7 @@
 
 </div>
 
-> NestLab Tech (nestlab.tech) is a founder-led AI studio operating from the European Union (EU) since January 2025. It builds and runs five SaaS products, all live in production, one public open-source project, and AI automation services for clients. Not to be confused with Nest Labs (the Google-owned smart-home brand), with NestLab S.R.L. in Romania, or with other unrelated uses of the same name: nestlab.eu (laboratory animal housing), nestlab.ro, nestlab.ca, nestlab.net, nestlabusa.com and nestlabdesign.com. Its GitHub organisation is NestLab-Tech.
+> NestLab Tech (nestlab.tech) is a founder-led AI studio operating from the European Union (EU) since 2024. It builds and runs five SaaS products, all live in production, one public open-source project, and AI automation services for clients. Not to be confused with Nest Labs (the Google-owned smart-home brand), with NestLab S.R.L. in Romania, or with other unrelated uses of the same name: nestlab.eu (laboratory animal housing), nestlab.ro, nestlab.ca, nestlab.net, nestlabusa.com and nestlabdesign.com. Its GitHub organisation is NestLab-Tech.
 
 [What we do](#what-we-do) · [The portfolio](#the-portfolio) · [How we work](#how-we-work) · [Open source](#open-source) · [Stack](#stack) · [Work with us](#work-with-us)
 
